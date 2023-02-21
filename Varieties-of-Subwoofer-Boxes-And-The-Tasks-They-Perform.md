@@ -74,7 +74,7 @@ You may even get more incredible bass at specific frequencies if you adjust the 
 
 When I'm talking to potential clients about subwoofer enclosures, I always ask, "What kind of music do you like?" The amounts of bass often created by instruments, whether actual or layered onto a keyboard, may vary significantly from one genre of music to another.
 
-A 10-inch sealed enclosure might be a good choice for listening to rock or country music. A sealed enclosure will make things like instruments able to kick clearly and with the swift punch and release you need to get the most out of your audio experience.
+A 10-inch sealed enclosure might be a good choice for listening to rock or country music. A sealed enclosure will make things like instruments able to kick clearly and with the swift punch and release you need to [get the most out of your audio experience](https://youramazingcar.com/car-stereo-subwoofer-output/).
 
 ## Is it preferable to have a larger subwoofer enclosure?
 
