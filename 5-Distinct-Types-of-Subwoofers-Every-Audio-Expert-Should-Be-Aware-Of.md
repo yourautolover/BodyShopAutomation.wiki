@@ -76,7 +76,7 @@ Powered subwoofers, like passive subwoofers, are [designed to reproduce low freq
 
 Generally, the lowest frequencies are produced by more powerful subwoofers, which are more powerful, bigger in size, and enclosed inside enclosures built to reproduce low bass notes. Depending on the design, the frequency response may extend to 20 Hertz (Hz), which is outside the range of human hearing.
 
-Subwoofers can reproduce low-frequency sounds with a greater degree of precision as compared to full-range speakers. The cone of a powered subwoofer may be constructed out of a wide range of materials, much like the cones of other speakers. Paper, synthetic materials, and various mixtures of the two are included in this category.
+Subwoofers can [reproduce low-frequency sounds](https://youramazingcar.com/what-is-lfe-on-a-subwoofer/) with a greater degree of precision as compared to full-range speakers. The cone of a powered subwoofer may be constructed out of a wide range of materials, much like the cones of other speakers. Paper, synthetic materials, and various mixtures of the two are included in this category.
 
 While paper may not survive as long as other materials, owing to its lower density composition, it does give a rapid reaction to the music. The cone's material similarly impacts the audio quality of the subwoofer. However, the listener has a significant amount of say in which cone they choose since it is mostly a matter of personal choice.
 
