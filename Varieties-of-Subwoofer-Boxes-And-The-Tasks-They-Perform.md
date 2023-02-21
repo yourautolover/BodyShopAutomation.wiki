@@ -84,7 +84,7 @@ There is a lot of back-and-forth discussion about how big a subwoofer enclosure 
 
 There are certain advantages that come along with having a larger enclosure to house your animal. To begin, you will have the ability to get a more potent bass with far less distortion. The second benefit is that you can produce more realistic bass tones. Lastly, you can employ an amplifier with a lower power output, resulting in cost savings.
 
-Nonetheless, choosing a larger subwoofer enclosure comes with a few drawbacks that should be considered. To begin, constructing or purchasing a bigger enclosure can be more costly. If you want bass notes that are precise and measured, as a general rule, I would suggest going with a smaller box (sealed).
+Nonetheless, [choosing a larger subwoofer](https://youramazingcar.com/what-is-a-subwoofer/) comes with a few drawbacks that should be considered. To begin, constructing or purchasing a bigger enclosure can be more costly. If you want bass notes that are precise and measured, as a general rule, I would suggest going with a smaller box (sealed).
 
 ## What is the most significant material to use when making a box for a subwoofer?
 
