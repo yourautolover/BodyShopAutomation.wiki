@@ -86,7 +86,7 @@ Each situation that calls for using a passive subwoofer is [suitable for install
 
 The many applications for powered subwoofers call for various designs, each of which may be purchased at different prices. Large subwoofers with a measurement of at least 18 inches (45.72 cm) built for live events often have a higher price tag than smaller subwoofers designed for home theaters and cars. Powerful subwoofers that are intended specifically for use in music production often cost more than subwoofers designed for use in household or vehicle audio systems.
 
-The greater expenses may be explained by higher power ratings and better accuracy when reproducing sounds. Enclosures that are used for automotive audio subwoofers often allow more styling choices than other types of enclosures, such as a wider range of color options and the opportunity to have carpeting installed within the enclosure.
+The greater expenses may be explained by higher power ratings and better accuracy when reproducing sounds. Enclosures that are used for automotive audio subwoofers often allow more [styling choices than other types of enclosures](https://youramazingcar.com/ported-vs-sealed-subwoofer/), such as a wider range of color options and the opportunity to have carpeting installed within the enclosure.
 
 It is possible to construct a powered subwoofer using individual components or a subwoofer kit, similar to how passive subwoofers are assembled. A powered subwoofer may be purchased as part of a package that includes an amplifier, audio connectors, and wire.
 
