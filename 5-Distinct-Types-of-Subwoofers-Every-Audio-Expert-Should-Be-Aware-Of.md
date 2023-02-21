@@ -40,7 +40,7 @@ A [subwoofer that is placed under a seat](https://youramazingcar.com/best-under-
 
 Subwoofer drivers are often used by audiophiles who are interested in improving the bass response of a vehicle's sound system. In most cases, these drivers are responsible for reproducing frequencies lower than 100 hertz. This frequency range encompasses various sounds, including those produced by bass guitars, kick drums, the deep notes of a pipe organ, and the noises made by hits or explosions. In most cases, one will feel it as much as one will hear it.
 
-The fact that a subwoofer is often a huge and hefty component that, in many cases, also necessitates the use of a large enclosure is one of the challenges of employing one. Because of this, it is challenging to install in vehicles with limited trunk space or vehicles whose owners need access to their trunks.
+The fact that a subwoofer is often a huge and hefty component that, in many cases, also necessitates the use of a large enclosure is one of the challenges of employing one. Because of this, it is [challenging to install in vehicles](https://youramazingcar.com/subwoofer-bass-problem/) with limited trunk space or vehicles whose owners need access to their trunks.
 
 This issue is remedied by the provision of a box that is both compact and self-contained, and that can, by definition, be placed under the front seat of a vehicle or truck. An underseat subwoofer. The tube subwoofer units that can be mounted in the trunk of a car are far more extensive than the available under-seat subwoofers. Most under-seat systems also have a powered subwoofer, relieving the user of the need to install an additional amplifier in the vehicle.
 
@@ -60,7 +60,7 @@ Subwoofers considered standard have the form of a cone, and to be appropriately 
 
 A conventional speaker for a subwoofer has the form of a cone, with a big magnet attached to the tip of the cone and the broad end pointing outward toward the listener. The mounting surface is often flush with the rim of the broad end of the cone, with the cone extending into the area behind the mounting surface. This is not possible in a lot of situations for a variety of different reasons.
 
-Most of the time, the issue is that the chosen site does not have sufficient clearance to accommodate the speaker. When subwoofers are mounted in separate boxes or enclosures, the huge size of the speaker necessitates the use of a box. This box may take up cargo space the owner would rather not provide.
+Most of the time, the issue is that the [chosen site does not have sufficient clearance](https://youramazingcar.com/where-should-subwoofer-be-placed/) to accommodate the speaker. When subwoofers are mounted in separate boxes or enclosures, the huge size of the speaker necessitates the use of a box. This box may take up cargo space the owner would rather not provide.
 
 The conventional layout of subwoofer speakers is adjusted in a shallow mount subwoofer to make it feasible to place the subwoofer with limited rear clearance. This makes it possible to mount the subwoofer. Several shallow-mount speakers can be installed with just half of the required back space for a similar standard subwoofer and, in some instances, even less clearance than that.
 
