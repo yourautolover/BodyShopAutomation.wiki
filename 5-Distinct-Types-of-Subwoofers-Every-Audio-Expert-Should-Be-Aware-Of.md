@@ -92,6 +92,6 @@ It is possible to construct a powered subwoofer using individual components or a
 
 The hookup wire makes the internal and permanent connection between the subwoofer and the amplifier. In contrast, the subwoofer's audio connections can be linked to a sound source such as an audio interface or stereo receiver. In certain instances, extra audio connections are supplied so that music may be sent from the subwoofer's internal amplifier to other speakers, such as mids and tweeters, capable of handling higher frequency ranges.
 
-A speaker enclosure, speaker batting, and a crossover may also be included in some kits in addition to these basic components. As a result of the speaker batting's ability to absorb acoustic reflections inside the subwoofer enclosure, the low-frequency bass may be reproduced with a more profound depth and a more linear frequency response.
+A speaker enclosure, speaker batting, and a [crossover may also be included in some kits](https://youramazingcar.com/subwoofer-crossover-80hz-or-120hz/) in addition to these basic components. As a result of the speaker batting's ability to absorb acoustic reflections inside the subwoofer enclosure, the low-frequency bass may be reproduced with a more profound depth and a more linear frequency response.
 
 When using a crossover, the incoming audio signal is segmented into many frequency bands, with the lowest frequencies sent to the subwoofer. If a crossover is not provided, it may be constructed into the subwoofer's amplifier.
