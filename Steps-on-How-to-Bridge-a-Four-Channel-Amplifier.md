@@ -1,14 +1,14 @@
 Now that you already know how to bridge a two-channel amp, it’s time for the four-channel amp. Here are steps that will help you bridge a four-channel amp properly:
 
-Step 1: Ensure that the Amplifier is Bridgeable
+**Step 1: Ensure that the Amplifier is Bridgeable**
 
 Just like the method above, you need to determine whether or not your four-channel amp is bridgeable. You can take all the same precautions and check the manual or research the amp model online. By doing so, you can be sure that your amp can be bridged with no issue.
 
-Step 2: Determine the Layout of the Equipment
+**Step 2: Determine the Layout of the Equipment**
 
 When you look at the four-channel amp, you will find eight terminals: channel one through channel four come with a positive (+) and a negative (–) terminal. 
 
-Step 3: Connect the Amplifier to the First Speaker
+**Step 3: Connect the Amplifier to the First Speaker**
 
 Look for the wires coming out of your speaker. Then, [connect your positive speaker](https://youramazingcar.com/best-15-inch-subwoofer/) lead into terminal A, which is a positive amplifier bridged terminal. After that, it’s time to connect your negative speaker lead into terminal D, which is negative for channel two or the negative bridged amplifier terminal.
 
@@ -16,7 +16,7 @@ Just like bridging your two-channel amp, you can connect those wires to the amp 
 
 Once you secure the speaker wires, it means you have successfully connected the first speaker into the bridgeable amplifier.
 
-Step 4: Connect the Amplifier to the Second Speaker
+**Step 4: Connect the Amplifier to the Second Speaker**
 
 In this step, you can follow the previous method. Ensure to take the speaker wires coming out from the speaker. This time, you have to connect the positive speaker lead into terminal E, which is positive for channel three. Then, connect the negative speaker lead into terminal H, which is negative for channel 4.
 
