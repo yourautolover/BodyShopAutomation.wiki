@@ -12,6 +12,8 @@ Powered subwoofers are normally categorized based on the size of the cone, which
 
 Each situation that calls for using a passive subwoofer is [suitable for installing a powered subwoofer](https://youramazingcar.com/best-powered-subwoofer-car-audio/). A few examples of common uses are found in-car sound systems, home audio, professional music creation, and live musical events. A powered subwoofer is a suitable alternative for applications that need the fewest components and those where space is very restricted. This is because the amplifier is located within the enclosure, which allows it to take up less room than an externally mounted amplifier would.
 
+## What Are The Different Powered Subwoofer Applications? 
+
 The many applications for powered subwoofers call for various designs, each of which may be purchased at different prices. Large subwoofers with a measurement of at least 18 inches (45.72 cm) built for live events often have a higher price tag than smaller subwoofers designed for home theaters and cars. Powerful subwoofers that are intended specifically for use in music production often cost more than subwoofers designed for use in household or vehicle audio systems.
 
 The greater expenses may be explained by higher power ratings and better accuracy when reproducing sounds. Enclosures that are used for automotive audio subwoofers often allow more [styling choices than other types of enclosures](https://youramazingcar.com/ported-vs-sealed-subwoofer/), such as a wider range of color options and the opportunity to have carpeting installed within the enclosure.
